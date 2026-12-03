@@ -1,6 +1,8 @@
 const LanguageToggle = () => {
     return (
-        <div></div>
+        <div>
+            Language Toggle
+        </div>
     );
 };
 
