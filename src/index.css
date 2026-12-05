@@ -1,1 +1,32 @@
 @import "tailwindcss";
+
+/* Custom Scrollbar (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+    width: 9px;
+    height: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    /* Tailwind purple-600 */
+    background-color: #9333ea;
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    /* Tailwind purple-700 */
+    background-color: #7e22ce;
+}
+
+/* Fallback for Firefox */
+@supports not selector(::-webkit-scrollbar) {
+    html {
+        scrollbar-width: thin;
+        scrollbar-color: #9333ea transparent;
+    }
+}
