@@ -59,7 +59,7 @@ const StoryCard = ({ story }) => {
                 {/* Link to the full story detail page */}
                 <Link
                     to={`/story/${story.slug}`}
-                    className="inline-flex items-center space-x-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-3 rounded-full hover:from-purple-600 hover:to-pink-600 transition-all duration-300 shadow-md hover:shadow-lg transform hover:scale-105"
+                    className="inline-flex items-center space-x-2 bg-linear-to-r from-purple-500 to-pink-500 text-white px-6 py-3 rounded-full hover:from-purple-600 hover:to-pink-600 transition-all duration-300 shadow-md hover:shadow-lg transform hover:scale-105"
                 >
                     {/* Small book icon inside the button */}
                     <BookOpen className="w-4 h-4" />
